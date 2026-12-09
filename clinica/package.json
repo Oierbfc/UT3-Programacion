@@ -1,0 +1,7 @@
+{
+  "name": "clinica-sprints",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^5.1.0", "mysql2": "^3.14.0", "dotenv": "^17.0.0" }
+}

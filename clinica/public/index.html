@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Clínica | Pacientes</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div>
+                <span class="marca">CLÍNICA</span>
+                <h1>Gestión de pacientes</h1>
+                <p>Registro y consulta de pacientes</p>
+            </div>
+            <a href="documentacion.html">Documentación del proyecto</a>
+        </header>
+        <main>
+            <section>
+                <h2>Registrar paciente</h2>
+                <form id="formulario">
+                    <label for="nombre">Nombre completo</label>
+                    <input id="nombre" maxlength="100" required>
+                    <label for="telefono">Teléfono</label>
+                    <input id="telefono" type="tel" maxlength="30" required>
+                    <button>Guardar paciente</button>
+                </form>
+                <p id="mensaje" role="status"></p>
+            </section>
+            <section>
+                <h2>Pacientes registrados</h2>
+                <p id="estado">Cargando pacientes…</p>
+                <ul id="pacientes"></ul>
+            </section>
+        </main>
+        <script src="app.js"></script>
+    </body>
+</html>
